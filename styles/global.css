@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-purple-50: hsl(260, 100%, 95%);
+    --primary-purple-300: hsl(264, 82%, 80%);
+    --primary-purple-500: hsl(263, 55%, 52%);
+
+    --neutral-white: hsl(0, 0%, 100%);
+    --neutral-grey-100: hsl(214, 17%, 92%);
+    --neutral-grey-200: hsl(0, 0%, 81%);
+    --neutral-grey-400: hsl(224, 10%, 45%);
+    --neutral-grey-500: hsl(217, 19%, 35%);
+    --neutral-dark-blue: hsl(219, 29%, 14%);
+    --neutral-black: hsl(0, 0%, 7%);
+}
+
+body {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    background-color: var(--primary-purple-50);
+    overflow: hidden;
+}
+
+h2 {
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 4px;
+    line-height: 1.2rem;
+}
+
+p {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.2rem;
+}
+
+.imagem-usuario {
+    width: 45px;
+    border-radius: 25px;
+}
+
+.padding-depoimento {
+    padding: 30px;
+}
+
+.border-radius {
+    border-radius: 8px;
+}
